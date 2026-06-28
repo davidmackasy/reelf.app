@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+/* Studio dark theme — applies only under /studio routes */
+.studio-theme {
+  --studio-bg: #0a0a0b;
+  --studio-surface: #141416;
+  --studio-surface-hover: #1c1c1f;
+  --studio-border: #2a2a2e;
+  --studio-text: #f4f4f5;
+  --studio-muted: #a1a1aa;
+  --studio-accent: #ffffff;
+  --studio-sidebar-width: 240px;
+  background-color: var(--studio-bg);
+  color: var(--studio-text);
+  min-height: 100vh;
+}
+
+.studio-sidebar {
+  width: var(--studio-sidebar-width);
+  background-color: var(--studio-surface);
+  border-right: 1px solid var(--studio-border);
+}
+
+.studio-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.625rem 0.875rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--studio-muted);
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.studio-nav-link:hover {
+  background-color: var(--studio-surface-hover);
+  color: var(--studio-text);
+}
+
+.studio-nav-link[data-active="true"] {
+  background-color: var(--studio-surface-hover);
+  color: var(--studio-accent);
+  font-weight: 500;
+}
+
+.studio-nav-link[data-disabled="true"] {
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.studio-card {
+  background-color: var(--studio-surface);
+  border: 1px solid var(--studio-border);
+  border-radius: 0.75rem;
+}
